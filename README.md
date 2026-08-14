@@ -1,16 +1,17 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**VaidehiPatel2107/VaidehiPatel2107** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:05050D,50:111A3A,100:24104F&height=180&section=header&text=VAIDEHI&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35"/>
 
-Here are some ideas to get you started:
+### `computer science • code • curiosity`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+✦ · ˚ · ✦ · ˚ · ✦ · ˚ · ✦
+
+</div>
+
+---
+
+## 🌙 currently
+
+```text
+C++          Java          DSA
+Web Dev      Git           GitHub
