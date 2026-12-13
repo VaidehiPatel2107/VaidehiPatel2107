@@ -7,17 +7,19 @@
 
 ## About me
 
-### I study Computer Science & Engineering at CHARUSAT. I’m drawn to work where I get to shape the idea and help build it.
+I study Computer Science & Engineering at CHARUSAT. I’m drawn to work where I get to shape the idea and help build it.
 
 ## Selected work
 
-[GridGuard AI](#gridguard-ai) · [MachineMitra AI](#machinemitra-ai) · [Spandan AI](#spandan-ai)
+[GridGuard](#gridguard) · [MachineMitra](#machinemitra) · [Spandan AI](#spandan-ai)
 
-### [GridGuard AI](https://github.com/VaidehiPatel2107/bob-ai-hackathon-VertexAI)
+<a name="gridguard-ai"></a>
+
+### [GridGuard](https://github.com/VaidehiPatel2107/bob-ai-hackathon-VertexAI)
 
 01 · Energy infrastructure
 
-**Which equipment should a grid operator inspect first?** I led **Team VERTEXAI** at the IBM Bob AI Innovation Hackathon. We built a dashboard that ranks transformers and substation equipment by failure risk and recommends preventive maintenance. The prototype uses rule-based scoring on demonstration data.
+Which equipment should a grid operator inspect first? I led Team VERTEXAI at the IBM Bob AI Innovation Hackathon. We built a dashboard that ranks transformers and substation equipment by failure risk and recommends preventive maintenance. The prototype uses rule-based scoring on demonstration data.
 
 [**View repository**](https://github.com/VaidehiPatel2107/bob-ai-hackathon-VertexAI) · Python, FastAPI, pandas, NumPy
 
@@ -28,11 +30,13 @@ The copilot answers questions about equipment risk, outage priorities, and recom
 
 </details>
 
-### [MachineMitra AI](https://github.com/VaidehiPatel2107/MachineMitra)
+<a name="machinemitra-ai"></a>
+
+### [MachineMitra](https://github.com/VaidehiPatel2107/MachineMitra)
 
 02 · Industrial monitoring
 
-**How can a small factory monitor aging equipment?** I contributed to the SSIP team developing an AI retrofit concept for legacy machinery. Our React prototype brings machine health, sensor readings and alerts into one dashboard.
+How can a small factory monitor aging equipment? I contributed to the SSIP team developing an AI retrofit concept for legacy machinery. Our React prototype brings machine health, sensor readings and alerts into one dashboard.
 
 [**View repository**](https://github.com/VaidehiPatel2107/MachineMitra) · React, Vite, JavaScript
 
@@ -40,7 +44,7 @@ The copilot answers questions about equipment risk, outage priorities, and recom
 
 03 · Edge AI for agriculture
 
-**What could a pump’s sound tell us before it breaks?** I trained an acoustic anomaly detector in Edge Impulse, deployed it on an ESP32-S3, integrated WhatsApp alerts, and built the project website.
+What could a pump’s sound tell us before it breaks? I trained an acoustic anomaly detector in Edge Impulse, deployed it on an ESP32-S3, integrated WhatsApp alerts, and built the project website.
 
 <details open>
 <summary>Technical stack</summary>
@@ -60,10 +64,10 @@ Edge Impulse, ESP32-S3, FFT / MFCC, SIM800L
 
 ## Leadership & milestones
 
-- **Seva First Innovation Challenge 2026** · I worked on **VahakIN**, a GPS/GSM telemetry prototype to help transport authorities enforce vehicle non-use declarations. Our team received **first prize**, a ₹2,00,000 team award.
-- **IBM Bob AI Innovation Hackathon** · I led **Team VERTEXAI**, the team behind GridGuard AI.
-- **SSIP Phase 1** · I contributed to **MachineMitra AI**, which received a **₹60,000 team grant**.
-- **Aikyam National-Level Science Fair** · I led a Grade 12 SSIP team building a low-cost solution for small-scale farmers. We placed **first**.
+- **Seva First Innovation Challenge 2026** · I worked on VahakIN, a GPS/GSM telemetry prototype to help transport authorities enforce vehicle non-use declarations. Our team received first prize, a ₹2,00,000 team award.
+- **IBM Bob AI Innovation Hackathon** · I led Team VERTEXAI, the team behind GridGuard.
+- **SSIP Phase 1** · I contributed to MachineMitra, which received a ₹60,000 team grant.
+- **Aikyam National-Level Science Fair** · I led a Grade 12 SSIP team building a low-cost solution for small-scale farmers. We placed first.
 
 ## Technical toolkit
 
