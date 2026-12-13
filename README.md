@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-reduced-motion: no-preference)" srcset="assets/name-hero-motion.webp">
-  <img src="assets/name-hero.webp" width="1200" height="510" alt="Vaidehi Patel">
+  <img src="assets/name-hero.webp" alt="Vaidehi Patel">
 </picture>
 
 **From signal to solution.**
