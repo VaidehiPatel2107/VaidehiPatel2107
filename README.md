@@ -7,9 +7,7 @@
 
 ## About me
 
-### I study Computer Science & Engineering at CHARUSAT.
-
-I’m drawn to work where I get to shape the idea and help build it.
+### I study Computer Science & Engineering at CHARUSAT. I’m drawn to work where I get to shape the idea and help build it.
 
 ## Selected work
 
