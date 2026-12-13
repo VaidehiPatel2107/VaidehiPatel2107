@@ -7,9 +7,7 @@
 
 ## About me
 
-I’m a **Computer Science & Engineering student at CHARUSAT**. My favorite part of building is finding the clue that makes a problem easier to solve. Sometimes it’s a sound from an irrigation pump. Other times it’s a reading from a factory machine or a risk score that helps a grid operator decide what to inspect first.
-
-I like taking a project from that first clue all the way to something someone can try, whether that means training a model, building a dashboard, or figuring out what the prototype needs next.
+I study **Computer Science & Engineering at CHARUSAT**. I build tools that help people spot trouble early. Sometimes the first clue is a pump that sounds a little off.
 
 ## Selected work
 
