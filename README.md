@@ -7,7 +7,7 @@
 
 ## About me
 
-I study **Computer Science & Engineering at CHARUSAT**. I build tools that help people spot trouble early. Sometimes the first clue is a pump that sounds a little off.
+I study **Computer Science & Engineering at CHARUSAT**. My favorite part of building is handing someone the first version, saying “Try this,” and seeing what they do before I explain a thing.
 
 ## Selected work
 
