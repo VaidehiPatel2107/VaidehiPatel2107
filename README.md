@@ -7,7 +7,9 @@
 
 ## About me
 
-I study **Computer Science & Engineering at CHARUSAT**. My favorite part of building is handing someone the first version, saying “Try this,” and seeing what they do before I explain a thing.
+### I study Computer Science & Engineering at CHARUSAT.
+
+I’m drawn to work where I get to shape the idea and help build it.
 
 ## Selected work
 
@@ -15,11 +17,11 @@ I study **Computer Science & Engineering at CHARUSAT**. My favorite part of buil
 
 ### [GridGuard AI](https://github.com/VaidehiPatel2107/bob-ai-hackathon-VertexAI)
 
-`01 / ENERGY INFRASTRUCTURE`
+01 · Energy infrastructure
 
 **Which equipment should a grid operator inspect first?** I led **Team VERTEXAI** at the IBM Bob AI Innovation Hackathon. We built a dashboard that ranks transformers and substation equipment by failure risk and recommends preventive maintenance. The prototype uses rule-based scoring on demonstration data.
 
-[**View repository**](https://github.com/VaidehiPatel2107/bob-ai-hackathon-VertexAI) · `Python` `FastAPI` `pandas` `NumPy`
+[**View repository**](https://github.com/VaidehiPatel2107/bob-ai-hackathon-VertexAI) · Python, FastAPI, pandas, NumPy
 
 <details>
 <summary>About the Grid Operations Copilot</summary>
@@ -30,22 +32,22 @@ The copilot answers questions about equipment risk, outage priorities, and recom
 
 ### [MachineMitra AI](https://github.com/VaidehiPatel2107/MachineMitra)
 
-`02 / INDUSTRIAL MONITORING`
+02 · Industrial monitoring
 
 **How can a small factory monitor aging equipment?** I contributed to the SSIP team developing an AI retrofit concept for legacy machinery. Our React prototype brings machine health, sensor readings and alerts into one dashboard.
 
-[**View repository**](https://github.com/VaidehiPatel2107/MachineMitra) · `React` `Vite` `JavaScript`
+[**View repository**](https://github.com/VaidehiPatel2107/MachineMitra) · React, Vite, JavaScript
 
 ### Spandan AI
 
-`03 / EDGE AI FOR AGRICULTURE`
+03 · Edge AI for agriculture
 
 **What could a pump’s sound tell us before it breaks?** I trained an acoustic anomaly detector in Edge Impulse, deployed it on an ESP32-S3, integrated WhatsApp alerts, and built the project website.
 
 <details open>
 <summary>Technical stack</summary>
 
-`Edge Impulse` `ESP32-S3` `FFT / MFCC` `SIM800L`
+Edge Impulse, ESP32-S3, FFT / MFCC, SIM800L
 
 </details>
 
