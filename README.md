@@ -1,4 +1,7 @@
-![Vaidehi Patel — CSE student at CHARUSAT. From signal to solution.](assets/signal-banner.webp)
+<picture>
+  <source media="(prefers-reduced-motion: no-preference)" srcset="assets/editorial-hero-motion.webp">
+  <img src="assets/editorial-hero.webp" width="1200" height="482" alt="Vaidehi Patel · CSE student at CHARUSAT · From signal to solution.">
+</picture>
 
 I study **Computer Science & Engineering at CHARUSAT** and build tools that help people spot problems sooner. I’ve worked on equipment monitoring for factories, acoustic detection for irrigation pumps, and a dashboard for prioritizing grid maintenance.
 
@@ -10,39 +13,34 @@ I study **Computer Science & Engineering at CHARUSAT** and build tools that help
 
 ### GridGuard AI
 
-**Which equipment should a grid operator inspect first?** I led **Team VERTEXAI** at the IBM Bob AI Innovation Hackathon. We built a dashboard that ranks transformers and substation equipment by failure risk and recommends preventive maintenance. The prototype uses rule-based scoring on demonstration data.
+`01 / ENERGY INFRASTRUCTURE`
+
+> **Which equipment should a grid operator inspect first?** I led **Team VERTEXAI** at the IBM Bob AI Innovation Hackathon. We built a dashboard that ranks transformers and substation equipment by failure risk and recommends preventive maintenance. The prototype uses rule-based scoring on demonstration data.
 
 [**View repository**](https://github.com/VaidehiPatel2107/bob-ai-hackathon-VertexAI) · `Python` `FastAPI` `pandas` `NumPy`
 
-[![GridGuard AI dashboard showing equipment-risk and outage indicators](assets/grid-overview.webp)](https://github.com/VaidehiPatel2107/bob-ai-hackathon-VertexAI)
-
 <details>
-<summary>See the Grid Operations Copilot</summary>
+<summary>About the Grid Operations Copilot</summary>
 
-![GridGuard AI Copilot alongside asset-risk details](assets/grid-copilot.webp)
+The copilot answers questions about equipment risk, outage priorities, and recommended maintenance actions.
 
 </details>
 
 ### MachineMitra AI
 
+`02 / INDUSTRIAL MONITORING`
+
 **How can a small factory monitor aging equipment?** I contributed to the SSIP team developing an AI retrofit concept for legacy machinery. Our React prototype brings machine health, sensor readings and alerts into one dashboard.
 
 [**View repository**](https://github.com/VaidehiPatel2107/MachineMitra) · `React` `Vite` `JavaScript`
 
-![MachineMitra concept diagram connecting sensor readings, machine health and maintenance alerts](assets/machinemitra-concept.webp)
-
 ### Spandan AI
+
+`03 / EDGE AI FOR AGRICULTURE`
 
 **What could a pump’s sound tell us before it breaks?** I trained an acoustic anomaly detector in Edge Impulse, deployed it on an ESP32-S3, integrated WhatsApp alerts, and built the project website.
 
 `Edge Impulse` `ESP32-S3` `FFT / MFCC` `SIM800L`
-
-<details>
-<summary>See artwork from the Spandan AI project</summary>
-
-![An irrigation pump in a field, from the Spandan AI project site](assets/spandan.webp)
-
-</details>
 
 <details>
 <summary>More builds</summary>
