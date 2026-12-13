@@ -1,21 +1,23 @@
 <picture>
-  <source media="(prefers-reduced-motion: no-preference)" srcset="assets/editorial-hero-motion.webp">
-  <img src="assets/editorial-hero.webp" width="1200" height="482" alt="Vaidehi Patel · CSE student at CHARUSAT · From signal to solution.">
+  <source media="(prefers-reduced-motion: no-preference)" srcset="assets/name-hero-motion.webp">
+  <img src="assets/name-hero.webp" width="1200" height="510" alt="Vaidehi Patel">
 </picture>
+
+**From signal to solution.**
 
 I study **Computer Science & Engineering at CHARUSAT** and build tools that help people spot problems sooner. I’ve worked on equipment monitoring for factories, acoustic detection for irrigation pumps, and a dashboard for prioritizing grid maintenance.
 
 [Explore my work](#selected-work) · [Leadership](#leadership--milestones) · [Résumé](assets/Vaidehi-Patel-Resume.docx?raw=true) · [LinkedIn](https://www.linkedin.com/in/vaidehipatel2107/)
 
----
-
 ## Selected work
 
-### GridGuard AI
+[GridGuard AI](#gridguard-ai) · [MachineMitra AI](#machinemitra-ai) · [Spandan AI](#spandan-ai)
+
+### [GridGuard AI](https://github.com/VaidehiPatel2107/bob-ai-hackathon-VertexAI)
 
 `01 / ENERGY INFRASTRUCTURE`
 
-> **Which equipment should a grid operator inspect first?** I led **Team VERTEXAI** at the IBM Bob AI Innovation Hackathon. We built a dashboard that ranks transformers and substation equipment by failure risk and recommends preventive maintenance. The prototype uses rule-based scoring on demonstration data.
+**Which equipment should a grid operator inspect first?** I led **Team VERTEXAI** at the IBM Bob AI Innovation Hackathon. We built a dashboard that ranks transformers and substation equipment by failure risk and recommends preventive maintenance. The prototype uses rule-based scoring on demonstration data.
 
 [**View repository**](https://github.com/VaidehiPatel2107/bob-ai-hackathon-VertexAI) · `Python` `FastAPI` `pandas` `NumPy`
 
@@ -26,7 +28,7 @@ The copilot answers questions about equipment risk, outage priorities, and recom
 
 </details>
 
-### MachineMitra AI
+### [MachineMitra AI](https://github.com/VaidehiPatel2107/MachineMitra)
 
 `02 / INDUSTRIAL MONITORING`
 
@@ -40,7 +42,12 @@ The copilot answers questions about equipment risk, outage priorities, and recom
 
 **What could a pump’s sound tell us before it breaks?** I trained an acoustic anomaly detector in Edge Impulse, deployed it on an ESP32-S3, integrated WhatsApp alerts, and built the project website.
 
+<details open>
+<summary>Technical stack</summary>
+
 `Edge Impulse` `ESP32-S3` `FFT / MFCC` `SIM800L`
+
+</details>
 
 <details>
 <summary>More builds</summary>
